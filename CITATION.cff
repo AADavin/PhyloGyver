@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use phylogyver, please cite it as below."
+type: software
+title: phylogyver
+version: 0.2.0
+authors:
+  - family-names: "Davín"
+    given-names: "Adrián A."
+license: MIT
+repository-code: "https://github.com/AADavin/PhyloGyver"

@@ -1,0 +1,43 @@
+#hammond-gene-tree-summary	2	HAMMOND 0.1.0
+#trees	3
+#rooted	false
+#reroot	none
+#one_root	false
+#widest_node	0
+#spread_known	no
+#genes_outside	4
+#genomes_outside	g1	g10	g3	g5
+#clades	11
+#splits	11
+#section	genes
+gene	name	quoted
+0	g2_1	no
+1	g4_1	no
+2	g6_1	no
+3	g9_1	no
+#section	clades
+clade	genes	trees	mean_length	length_spread	lengths_missing
+0	0	3	0.3	0	0
+1	1	3	0.3	0	0
+2	2	3	0.46666666666666673	0	0
+3	3	3	0.9	0	0
+4	0,1	3	0.16666666666666666	0	0
+5	2,3	3	0.16666666666666666	0	0
+6	0,1,2	3	0.9	0	0
+7	0,1,3	3	0.4666666666666666	0	0
+8	0,2,3	3	0.3	0	0
+9	1,2,3	3	0.3	0	0
+10	0,1,2,3	3	0	0	3
+#section	splits
+clade	child_a	child_b	trees
+4	0	1	3
+5	2	3	3
+6	4	2	3
+7	4	3	3
+8	0	5	3
+9	1	5	3
+10	0	9	3
+10	4	5	3
+10	6	3	3
+10	7	2	3
+10	8	1	3

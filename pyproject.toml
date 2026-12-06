@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phylogyver"
+version = "0.2.0"
+description = "Prepare genome-evolution datasets (genomes, species trees, gene families) for reconciliation software"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Adrián A. Davín" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/AADavin/PhyloGyver"
+Repository = "https://github.com/AADavin/PhyloGyver"
+Issues = "https://github.com/AADavin/PhyloGyver/issues"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+phylogyver = "phylogyver.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
