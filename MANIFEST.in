@@ -1,0 +1,5 @@
+include CITATION.cff
+include tests/helpers.py
+recursive-include tests/data *
+recursive-include docs *.md *.svg
+recursive-include examples *

@@ -1,22 +1,22 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/logo/phylogyver-logo-dark.svg">
-  <img alt="phylogyver" src="docs/logo/phylogyver-logo.svg" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AADavin/PhyloGyver/main/docs/logo/phylogyver-logo-dark.svg">
+  <img alt="phylogyver" src="https://raw.githubusercontent.com/AADavin/PhyloGyver/main/docs/logo/phylogyver-logo.svg" width="420">
 </picture>
 
 phylogyver is a Python toolkit that prepares genome-evolution datasets for reconciliation software such as [HAMMOND](https://github.com/AADavin/HAMMOND). It builds a folder HAMMOND reads from a species tree, families, optional missing fractions, and an optional taxonomy table.
 
 ## What it does
 
-- [`pick`](docs/pick.md): choose N genomes spread evenly along a species tree, including forced genomes first.
-- [`prune`](docs/prune.md): prune a species tree to the chosen genomes.
-- [`name`](docs/name.md): name internal nodes of a species tree.
-- [`roots`](docs/roots.md): list every branch that can hold a candidate root.
-- [`cut`](docs/cut.md): cut families to the genomes of a species tree, writing one clades file per retained family.
-- [`summarise`](docs/summarise.md): summarise families whole, with no species tree.
-- [`index`](docs/index.md): write `index.tsv` for a folder of clades files.
-- [`completeness`](docs/completeness.md): convert missing fractions into a completeness table.
-- [`dataset`](docs/dataset.md): run pick, prune, name, roots, cut and completeness into a new folder.
-- [`uncertainty`](docs/uncertainty.md): report how uncertain each family's gene trees are, one row per family, from .ale files, gene trees or clades files.
+- [`pick`](https://github.com/AADavin/PhyloGyver/blob/main/docs/pick.md): choose N genomes spread evenly along a species tree, including forced genomes first.
+- [`prune`](https://github.com/AADavin/PhyloGyver/blob/main/docs/prune.md): prune a species tree to the chosen genomes.
+- [`name`](https://github.com/AADavin/PhyloGyver/blob/main/docs/name.md): name internal nodes of a species tree.
+- [`roots`](https://github.com/AADavin/PhyloGyver/blob/main/docs/roots.md): list every branch that can hold a candidate root.
+- [`cut`](https://github.com/AADavin/PhyloGyver/blob/main/docs/cut.md): cut families to the genomes of a species tree, writing one clades file per retained family.
+- [`summarise`](https://github.com/AADavin/PhyloGyver/blob/main/docs/summarise.md): summarise families whole, with no species tree.
+- [`index`](https://github.com/AADavin/PhyloGyver/blob/main/docs/index.md): write `index.tsv` for a folder of clades files.
+- [`completeness`](https://github.com/AADavin/PhyloGyver/blob/main/docs/completeness.md): convert missing fractions into a completeness table.
+- [`dataset`](https://github.com/AADavin/PhyloGyver/blob/main/docs/dataset.md): run pick, prune, name, roots, cut and completeness into a new folder.
+- [`uncertainty`](https://github.com/AADavin/PhyloGyver/blob/main/docs/uncertainty.md): report how uncertain each family's gene trees are, one row per family, from .ale files, gene trees or clades files.
 
 ## Install
 
@@ -140,7 +140,7 @@ The `--threads` option controls concurrent family processing; the default uses a
 
 ### `summarise`
 
-`summarise` summarises each family whole, without a species tree. Each tree bundle gives a clades bundle and `index.tsv`. Run this example from `examples/small/`; see [docs/summarise.md](docs/summarise.md).
+`summarise` summarises each family whole, without a species tree. Each tree bundle gives a clades bundle and `index.tsv`. Run this example from `examples/small/`; see [docs/summarise.md](https://github.com/AADavin/PhyloGyver/blob/main/docs/summarise.md).
 
 The folder `bundles/` holds `chunk_01.tsv`, a tree bundle of famA (3 gene trees), famB (2) and famC (1), the same trees as `families/`.
 
@@ -284,8 +284,8 @@ The tests run every command on small hand-made inputs. They compare clades files
 
 ## Licence
 
-phylogyver is released under the MIT licence. See [LICENSE](LICENSE).
+phylogyver is released under the MIT licence. See [LICENSE](https://github.com/AADavin/PhyloGyver/blob/main/LICENSE).
 
 ## Cite
 
-To cite phylogyver, see [CITATION.cff](CITATION.cff).
+To cite phylogyver, see [CITATION.cff](https://github.com/AADavin/PhyloGyver/blob/main/CITATION.cff).

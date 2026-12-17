@@ -3,6 +3,8 @@ name: tests
 on:
   push:
   pull_request:
+  # so release.yml can require these tests before it publishes
+  workflow_call:
 
 jobs:
   pytest:
